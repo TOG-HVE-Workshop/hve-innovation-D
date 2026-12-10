@@ -1,0 +1,73 @@
+{
+  "project": {
+    "slug": "proposal-builder-aibs",
+    "name": "Proposal Builder for AI Business Solutions",
+    "entryMode": "capture",
+    "audiences": [
+      "Pre-sales and solution architects",
+      "Sales",
+      "Proposal reviewers"
+    ]
+  },
+  "phase": "discovery",
+  "frameworkSelections": {
+    "wcag-22": { "enabled": false },
+    "aria-apg": { "enabled": false },
+    "coga": { "enabled": false },
+    "section-508": { "enabled": false },
+    "en-301-549": { "enabled": false }
+  },
+  "controlMappings": [],
+  "riskClassification": {
+    "screeningSignals": [
+      "The proposed workflow includes proposal drafting and team review.",
+      "Delivery surfaces, assistive-technology coverage, and applicable obligations remain unconfirmed."
+    ]
+  },
+  "evidenceRegister": [],
+  "gates": {
+    "discovery": { "confirmed": false },
+    "framework-selection": { "confirmed": false },
+    "standards-mapping": { "confirmed": false },
+    "plan-risk-assessment": { "confirmed": false },
+    "impact-evidence": { "confirmed": false },
+    "backlog-handoff": { "confirmed": false }
+  },
+  "planRiskAssessment": {
+    "tradeoffs": [],
+    "watchlist": [
+      {
+        "id": "DISC-001",
+        "description": "Confirm delivery surfaces, interaction states, and ownership of project-authored versus upstream interfaces.",
+        "trigger": "A delivery surface or integration is selected."
+      },
+      {
+        "id": "DISC-002",
+        "description": "Confirm target devices, assistive technologies, accessibility evidence, and output document formats.",
+        "trigger": "A target environment or output format is selected."
+      },
+      {
+        "id": "DISC-003",
+        "description": "Confirm jurisdictions, contractual accessibility commitments, and existing assessment evidence.",
+        "trigger": "Deployment or procurement scope is confirmed."
+      },
+      {
+        "id": "DISC-004",
+        "description": "Determine whether AI-generated UI, alt text, or captions are in scope; generated proposal text alone does not establish this.",
+        "trigger": "The AI interaction and output design are confirmed."
+      }
+    ],
+    "deferredMitigations": []
+  },
+  "disclaimerShownAt": "2026-12-10T07:36:11Z",
+  "noticeLog": [
+    {
+      "noticeType": "session-start-disclaimer",
+      "shownAt": "2026-12-10T07:36:11Z",
+      "source": ".github/instructions/accessibility/accessibility-identity.instructions.md"
+    }
+  ],
+  "raiPlanRef": ".copilot-tracking/rai-plans/proposal-builder-aibs/rai-plan.md",
+  "securityPlanRef": null,
+  "ssscPlanRef": null
+}
