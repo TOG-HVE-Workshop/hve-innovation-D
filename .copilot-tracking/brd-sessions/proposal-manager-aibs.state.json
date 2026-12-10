@@ -1,0 +1,52 @@
+{
+  "brdFile": ".copilot-tracking/brd-sessions/proposal-manager-aibs-brd.md",
+  "sessionContext": ".copilot-tracking/research/2026-12-10/proposal-manager-aibs-session-context.md",
+  "lastAccessed": "2026-12-10T11:57:31.2904220+08:00",
+  "currentPhase": "Discover",
+  "disclaimerShownAt": "2026-12-10T11:57:31.2904220+08:00",
+  "noticeLog": [
+    {
+      "disclaimerId": "brd-full-disclaimer",
+      "shownAt": "2026-12-10T11:57:31.2904220+08:00"
+    }
+  ],
+  "phaseSkillsLoaded": [
+    "brd-author#discover"
+  ],
+  "brdToPrdHandoff": null,
+  "questionsAsked": [],
+  "answeredQuestions": {},
+  "referencesProcessed": [
+    {
+      "file": ".copilot-tracking/research/2026-12-10/proposal-manager-aibs-session-context.md",
+      "status": "analyzed",
+      "keyFindings": "Topic and synthetic-or-public evidence boundary."
+    },
+    {
+      "file": ".copilot-tracking/research/2026-12-10/proposal-manager-aibs-context-discovery-research.md",
+      "status": "analyzed",
+      "keyFindings": "Documented pre-sales process, service-specific draft SOP, AI example, and unresolved evidence gaps."
+    },
+    {
+      "file": ".copilot-tracking/research/workshop-input/leancanvas.md",
+      "status": "analyzed",
+      "keyFindings": "Draft business assumptions and unapproved candidate measures."
+    }
+  ],
+  "nextActions": [
+    "Identify the business sponsor, primary users, decision owner, and sign-off authorities.",
+    "Validate the problem, cost of doing nothing, and actual process.",
+    "Confirm product scope and non-goals, applicable rules, and candidate requirements.",
+    "Establish outcome baseline, target, timeframe, measurement source, and owner.",
+    "Obtain approved readable evidence for material source gaps."
+  ],
+  "qualityChecks": [
+    "draft-marked-for-human-review",
+    "candidate-requirements-linked-to-candidate-goal-and-acceptance-criteria",
+    "discover-gate-not-passed-ownership-scope-and-measures-unconfirmed"
+  ],
+  "userPreferences": {
+    "detail-level": "concise outline",
+    "evidence-boundary": "approved synthetic or public workshop material"
+  }
+}

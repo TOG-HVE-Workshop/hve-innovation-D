@@ -1,0 +1,65 @@
+{
+  "prdFile": ".copilot-tracking/prd-sessions/proposal-manager-aibs-prd.md",
+  "sessionContext": ".copilot-tracking/research/2026-12-10/proposal-manager-aibs-session-context.md",
+  "lastAccessed": "2026-12-10T11:59:26.8260633+08:00",
+  "currentPhase": "Assess",
+  "disclaimerShownAt": "2026-12-10T11:59:26.8260633+08:00",
+  "noticeLog": [
+    {
+      "disclaimerId": "prd-full-disclaimer",
+      "shownAt": "2026-12-10T11:59:26.8260633+08:00"
+    }
+  ],
+  "phaseSkillsLoaded": [
+    "prd-author#assess"
+  ],
+  "sourceBrd": ".copilot-tracking/brd-sessions/proposal-manager-aibs-brd.md",
+  "sourceBrdStatus": "draft",
+  "sourceBrdHandoff": null,
+  "questionsAsked": [],
+  "answeredQuestions": {},
+  "referencesProcessed": [
+    {
+      "file": ".copilot-tracking/research/2026-12-10/proposal-manager-aibs-session-context.md",
+      "status": "analyzed",
+      "keyFindings": "Topic and synthetic-or-public workshop evidence boundary."
+    },
+    {
+      "file": ".copilot-tracking/research/2026-12-10/proposal-manager-aibs-context-discovery-research.md",
+      "status": "analyzed",
+      "keyFindings": "Documented process, context-specific draft SOP, AI example, and unresolved evidence gaps."
+    },
+    {
+      "file": ".copilot-tracking/research/2026-12-10/proposal-manager-aibs-lean-canvas-research.md",
+      "status": "analyzed",
+      "keyFindings": "Earlier workshop evidence and limitations referenced by the context discovery research."
+    },
+    {
+      "file": ".copilot-tracking/brd-sessions/proposal-manager-aibs-brd.md",
+      "status": "analyzed",
+      "keyFindings": "Draft business goals and candidate requirements; not approved or handed off."
+    },
+    {
+      "file": ".copilot-tracking/research/workshop-input/leancanvas.md",
+      "status": "analyzed",
+      "keyFindings": "Draft user, value, and metric hypotheses."
+    }
+  ],
+  "nextActions": [
+    "Confirm primary users, their jobs, product owner, and decision authority.",
+    "Validate the problem, product scope, and user journeys.",
+    "Review candidate requirements, acceptance criteria, accessibility needs, and data and AI guardrails.",
+    "Establish outcome baseline, target, timeframe, measurement source, and owner.",
+    "Obtain approved readable evidence for material source gaps and complete BRD review."
+  ],
+  "qualityChecks": [
+    "draft-marked-for-human-review",
+    "candidate-requirements-linked-to-candidate-goal-and-acceptance-criteria",
+    "assess-gate-not-passed-primary-users-and-problem-unconfirmed",
+    "brd-source-is-draft-no-approved-handoff"
+  ],
+  "userPreferences": {
+    "detail-level": "concise outline",
+    "evidence-boundary": "approved synthetic or public workshop material"
+  }
+}
