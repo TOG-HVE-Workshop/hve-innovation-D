@@ -1,0 +1,96 @@
+{
+  "task_id": "proposal-builder-aibs-mvp",
+  "task_slug": "proposal-builder-aibs-mvp",
+  "session_name": "Proposal Builder MVP plan",
+  "parent_task": null,
+  "child_tasks": [],
+  "mode": "manual",
+  "active_phase": "Plan",
+  "status": "blocked",
+  "session_status": "running",
+  "artifact_paths": {
+    "research": ".copilot-tracking/research/2026-12-10/proposal-manager-aibs-context-discovery-research.md",
+    "plan": ".copilot-tracking/plans/2026-12-10/proposal-builder-aibs-mvp-plan.md",
+    "critique": ".copilot-tracking/reviews/plans/2026-12-10/proposal-builder-aibs-mvp-plan-critique.md",
+    "changes": null,
+    "review": null
+  },
+  "documents": {
+    "research": [
+      ".copilot-tracking/research/2026-12-10/proposal-manager-aibs-lean-canvas-research.md",
+      ".copilot-tracking/research/2026-12-10/proposal-manager-aibs-context-discovery-research.md"
+    ],
+    "plan": [
+      ".copilot-tracking/plans/2026-12-10/proposal-builder-aibs-mvp-plan.md"
+    ],
+    "critique": [
+      ".copilot-tracking/reviews/plans/2026-12-10/proposal-builder-aibs-mvp-plan-critique.md"
+    ],
+    "changes": [],
+    "review": []
+  },
+  "confirmed_decisions": [
+    {
+      "decision": "Plan the first MVP around one evidence-backed user job, including grounded responses, source citations, permission-aware retrieval, uncertainty, human escalation, and confirmation before external actions.",
+      "status": "current",
+      "evidence": "User request in this session."
+    },
+    {
+      "decision": "Address Microsoft Marketplace and Microsoft 365 Copilot Agent Store readiness without implementing or publishing; keep claims provisional pending current guidance, Partner Center state, and tenant feasibility.",
+      "status": "current",
+      "evidence": "User request in this session."
+    },
+    {
+      "decision": "Use the proposal-manager-aibs session context and its approved synthetic/public evidence boundary; save the plan under the approved .copilot-tracking/plans/ root.",
+      "status": "current",
+      "evidence": ".copilot-tracking/research/2026-12-10/proposal-manager-aibs-session-context.md."
+    },
+    {
+      "decision": "Planning decision participation is user-owned and progression remains manual.",
+      "status": "current",
+      "evidence": "Standalone /rpi-plan request; no implementation or publication requested."
+    },
+    {
+      "decision": "Planning critique setting is standard.",
+      "status": "current",
+      "evidence": "RPI Plan default; no user or parent override."
+    },
+    {
+      "decision": "Use a proposal contributor preparing a reviewable proposal draft from authorized CRM opportunity information and approved sources as the provisional planning job; do not treat the role or job as validated.",
+      "status": "proposed",
+      "evidence": "The user was unavailable to answer. Use proposal drafting as a provisional hypothesis aligned with the request; compare the non-AI template/review workflow and require accountable business-owner validation before product-specific work."
+    },
+    {
+      "decision": "Assess Marketplace and Microsoft 365 Copilot Agent Store as separate potential publication destinations without assuming the reported GitHub Copilot tool is an eligible artifact or changing the selected runtime.",
+      "status": "deferred",
+      "evidence": "User request requires readiness planning; .copilot-tracking/rai-plans/proposal-builder-aibs/rai-plan.md reports GitHub Copilot as fixed and M365 Copilot as unconfirmed. Verify exact package, current guidance, Partner Center, and tenant feasibility."
+    },
+    {
+      "decision": "Subagent use is auto where the planning protocol requires it and dispatch is available.",
+      "status": "current",
+      "evidence": "RPI Plan default; no user override."
+    }
+  ],
+  "blockers": [
+    {
+      "id": "D1",
+      "summary": "D1 is provisional and no accountable business owner is named; proposal drafting and the template/review comparator remain unvalidated alternatives.",
+      "resolution": "Proceed with proposal drafting only as a planning hypothesis. P01-T01 must compare alternatives and identify a business owner or keep product-specific work blocked."
+    },
+    {
+      "id": "PUB-1",
+      "summary": "Marketplace and Agent Store readiness cannot be determined until current Microsoft guidance, Partner Center account state, and target-tenant feasibility are verified.",
+      "resolution": "Current official guidance was fetched on 2026-12-10 and cited in the plan; recheck it for the selected artifact. Partner Center and tenant evidence remain unavailable, so no readiness, eligibility, or publication approval is claimed."
+    },
+    {
+      "id": "PLAN-CRITIQUE",
+      "summary": "The initial standard critique returned Revise. PC-012 remains open because the implementation surface is not selected and the plan has no conceptual change map.",
+      "resolution": "The plan records direct finding dispositions and remains not ready. Resolve the map limitation when D1/D2 establishes the surface; do not activate implementation."
+    }
+  ],
+  "next_action": {
+    "phase": "Plan",
+    "action": "Identify an accountable business owner and complete P01-T01 validation; keep the task in Plan and do not implement or publish."
+  },
+  "prioritized_follow_ups": null
+}
